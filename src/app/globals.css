@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: #0f0f1e;
+  color: #ffffff;
+  font-family: "Open Sans", sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32px 24px 48px;
+}
+
+.content {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.logo {
+  display: block;
+  width: min(280px, 72vw);
+  height: auto;
+  margin: 0 auto 40px;
+}
+
+.message {
+  font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+  line-height: 1.7;
+  color: #e8e8f0;
+}
+
+.message p + p {
+  margin-top: 1.1em;
+}
+
+.message .bold {
+  font-weight: 700;
+  color: #ffffff;
+}
